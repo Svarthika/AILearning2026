@@ -1,0 +1,11 @@
+# Dynamically typed
+
+age = 98
+print(type(age))
+age = "varthy"
+print(type(age))
+age = True
+print(type(age))
+
+long_var_name_is_created_here = "Hello"
+print(long_var_name_is_created_here)
